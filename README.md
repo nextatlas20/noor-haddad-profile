@@ -1,22 +1,22 @@
-# {{FULL_NAME}}
+# Noor Haddad
 
-{{POSITION}} · {{DEPARTMENT}}, {{AFFILIATION}}
+Assistant Professor · Urban Climate Science, Delft University of Technology
 
 ## Research
 
-{{RESEARCH_STATEMENT}}
+I study how cities respond to compound heat and flood risks by combining satellite observations, street-level sensor networks, and adaptation policy analysis.
 
 ## Research Interests
 
-- {{RESEARCH_INTEREST_1}}
-- {{RESEARCH_INTEREST_2}}
-- {{RESEARCH_INTEREST_3}}
-- {{RESEARCH_INTEREST_4}}
+- Urban heat islands
+- Compound climate extremes
+- Satellite remote sensing
+- Climate adaptation policy
 
 ## Contact
 
-- Email: {{EMAIL}}
-- GitHub: {{GITHUB_URL}}
-- ORCID: {{ORCID}}
+- Email: n.haddad@tudelft.nl
+- GitHub: [noorhaddad](https://github.com/noorhaddad)
+- ORCID: 0000-0002-1825-0097
 
 Full peer-reviewed publication list: [publications.md](publications.md)

@@ -1,14 +1,54 @@
 {
-  "name": "",
-  "position": "",
-  "department": "",
-  "affiliation": "",
-  "email": "",
-  "github": "",
-  "orcid": "",
-  "research_statement": "",
-  "research_interests": [],
-  "languages": [],
-  "education": [],
-  "awards": []
+  "name": "Noor Haddad",
+  "position": "Assistant Professor",
+  "department": "Urban Climate Science",
+  "affiliation": "Delft University of Technology",
+  "email": "n.haddad@tudelft.nl",
+  "github": "noorhaddad",
+  "orcid": "0000-0002-1825-0097",
+  "research_statement": "I study how cities respond to compound heat and flood risks by combining satellite observations, street-level sensor networks, and adaptation policy analysis.",
+  "research_interests": [
+    "Urban heat islands",
+    "Compound climate extremes",
+    "Satellite remote sensing",
+    "Climate adaptation policy"
+  ],
+  "languages": [
+    "Arabic",
+    "Dutch",
+    "English"
+  ],
+  "education": [
+    {
+      "degree": "PhD",
+      "field": "Environmental Engineering",
+      "institution": "ETH Zurich",
+      "start_year": 2015,
+      "end_year": 2019
+    },
+    {
+      "degree": "MSc",
+      "field": "Atmospheric Science",
+      "institution": "University of Cape Town",
+      "start_year": 2013,
+      "end_year": 2015
+    },
+    {
+      "degree": "BSc",
+      "field": "Physics",
+      "institution": "American University of Beirut",
+      "start_year": 2010,
+      "end_year": 2013
+    }
+  ],
+  "awards": [
+    {
+      "name": "Delft Climate Action Prize",
+      "year": 2023
+    },
+    {
+      "name": "ETH Medal for Outstanding Doctoral Thesis",
+      "year": 2020
+    }
+  ]
 }
